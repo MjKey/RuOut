@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "package": "ru.mjkey.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "plugin": "ru.mjkey.mixin.RuOutMixinPlugin",
+  "mixins": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

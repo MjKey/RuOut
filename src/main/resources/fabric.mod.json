@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "ruout",
+  "version": "${version}",
+  "name": "Draftout Russian Translation",
+  "description": "Russian translation for Draftout mod / Русификатор для мода Draftout",
+  "authors": [
+    "MjKey"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/ruout/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "preLaunch": [
+      "ru.mjkey.RuOutPreLaunch"
+    ],
+    "main": [
+      "ru.mjkey.RuOut"
+    ]
+  },
+  "mixins": [
+    "ruout.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.6",
+    "minecraft": "26.1.1"
+  }
+}
