@@ -1,6 +1,6 @@
 <div align="center">
 
-# Draftout Russian Translation (RuOut)
+# The Draftout Russifier
 
 [![Modrinth](https://img.shields.io/badge/Modrinth-Download-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/mod/the-draftout-russifier)
 [![Russian](https://img.shields.io/badge/Язык-Русский-005BBB?style=for-the-badge)](#русский)
