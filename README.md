@@ -29,7 +29,7 @@ Please read the [official Draftout rules (Section 03: Mod rules)](https://drafto
 
 ### 📦 Installation
 1. Install Minecraft **26.1.1** with **Fabric Loader**.
-2. Download the latest version from [Modrinth](https://modrinth.com/mod/the-draftout-russifier) or place `ruout-1.0.1.jar` into your `.minecraft/mods/` folder (alongside `draftout-1.15.1.jar`).
+2. Download the latest version from [Modrinth](https://modrinth.com/mod/the-draftout-russifier) or place `ruout-1.0.2.jar` into your `.minecraft/mods/` folder (alongside `draftout-1.15.1.jar`).
 3. Launch Minecraft and select Russian in the language settings.
 
 ### 🛠️ Building from source
@@ -59,7 +59,7 @@ The compiled jar will be available in `build/libs/`.
 
 ### 📦 Установка
 1. Установите Minecraft **26.1.1** с **Fabric Loader**.
-2. Скачайте файл с [Modrinth](https://modrinth.com/mod/the-draftout-russifier) или поместите файл `ruout-1.0.1.jar` в папку `.minecraft/mods/` (рядом с `draftout-1.15.1.jar`).
+2. Скачайте файл с [Modrinth](https://modrinth.com/mod/the-draftout-russifier) или поместите файл `ruout-1.0.2.jar` в папку `.minecraft/mods/` (рядом с `draftout-1.15.1.jar`).
 3. Запустите игру и выберите русский язык в настройках Minecraft.
 
 ### 🛠️ Сборка из исходников

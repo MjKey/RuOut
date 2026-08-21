@@ -3,7 +3,10 @@
   "package": "ru.mjkey.mixin",
   "compatibilityLevel": "JAVA_25",
   "plugin": "ru.mjkey.mixin.RuOutMixinPlugin",
-  "mixins": [],
+  "client": [
+    "client.ClientLanguageMixin",
+    "client.TitleScreenMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   }
