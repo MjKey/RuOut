@@ -6,6 +6,7 @@
 [![CurseForge](https://img.shields.io/badge/CurseForge-F16436?style=flat&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/the-draftout-russifier)
 [![Russian](https://img.shields.io/badge/Язык-Русский-005BBB?style=flat)](#русский)
 [![English](https://img.shields.io/badge/Language-English-d97706?style=flat)](#english)
+[![GitHub Downloads](https://img.shields.io/github/downloads/MjKey/RuOut/total?label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9&style=flat&logo=github&logoColor=white&color=181717)](https://github.com/MjKey/RuOut/releases)
 
 </div>
 
