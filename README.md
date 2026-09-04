@@ -2,9 +2,10 @@
 
 # The Draftout Russifier
 
-[![Modrinth](https://img.shields.io/badge/Modrinth-Download-00AF5C?style=for-the-badge&logo=modrinth&logoColor=white)](https://modrinth.com/mod/the-draftout-russifier)
-[![Russian](https://img.shields.io/badge/Язык-Русский-005BBB?style=for-the-badge)](#русский)
-[![English](https://img.shields.io/badge/Language-English-d97706?style=for-the-badge)](#english)
+[![Modrinth](https://img.shields.io/badge/Modrinth-00AF5C?style=flat&logo=modrinth&logoColor=white)](https://modrinth.com/mod/the-draftout-russifier)
+[![CurseForge](https://img.shields.io/badge/CurseForge-F16436?style=flat&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/the-draftout-russifier)
+[![Russian](https://img.shields.io/badge/Язык-Русский-005BBB?style=flat)](#русский)
+[![English](https://img.shields.io/badge/Language-English-d97706?style=flat)](#english)
 
 </div>
 
