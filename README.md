@@ -14,11 +14,11 @@
 
 ## English
 
-Unofficial Fabric localization mod for **Draftout** (Minecraft 26.1.1 Fabric).
+Unofficial Fabric localization mod for **Draftout** (Minecraft 26.4.1 Fabric).
 
 ### 🎯 Project Purpose
 This project is created **solely for the purpose of language translation and localization** of the Draftout mod into Russian:
-- Complete Russian translation of all 639 UI strings, menus, lobbies, settings, bingo goals, and replay controls.
+- Complete Russian translation of all 1,126 UI strings, menus, lobbies, settings, bingo goals, and replay controls.
 - Carefully aligned with official Minecraft Russian localization terminology.
 - The mod does not modify game mechanics, does not provide any gameplay advantages, and contains no cheats.
 
@@ -30,8 +30,8 @@ Please read the [official Draftout rules (Section 03: Mod rules)](https://drafto
 3. **Competitive Matches:** Official Draftout Competitive matches enforce a strict whitelist of allowed mods. You use this mod at your own risk. In private/custom lobbies, rules are defined by the lobby host.
 
 ### 📦 Installation
-1. Install Minecraft **26.1.1** with **Fabric Loader**.
-2. Download the latest version from [Modrinth](https://modrinth.com/mod/the-draftout-russifier) or place `ruout-1.0.2.jar` into your `.minecraft/mods/` folder (alongside `draftout-1.15.1.jar`).
+1. Install Minecraft **26.4.1** with **Fabric Loader**.
+2. Download the latest version from [Modrinth](https://modrinth.com/mod/the-draftout-russifier) or place `ruout-1.1.0.jar` into your `.minecraft/mods/` folder (alongside `draftout-1.20.2.jar`).
 3. Launch Minecraft and select Russian in the language settings.
 
 ### 🛠️ Building from source
@@ -44,11 +44,11 @@ The compiled jar will be available in `build/libs/`.
 
 ## Русский
 
-Неофициальный Fabric-мод для русификации мода **Draftout** (Minecraft 26.1.1 Fabric).
+Неофициальный Fabric-мод для русификации мода **Draftout** (Minecraft 26.4.1 Fabric).
 
 ### 🎯 Цель проекта
 Проект несёт **исключительно цель языковой локализации** мода Draftout на русский язык:
-- Полный перевод всех 639 элементов интерфейса, меню, лобби, настроек, доски целей (goals) и управления повторами (replays).
+- Полный перевод всех 1126 элементов интерфейса, меню, лобби, настроек, доски целей (goals) и управления повторами (replays).
 - Перевод выполнен с соблюдением канонической терминологии официальной русской локализации Minecraft.
 - Мод не изменяет механику игры, не даёт никаких игровых преимуществ и не содержит читов.
 
@@ -60,8 +60,8 @@ The compiled jar will be available in `build/libs/`.
 3. **Соревновательные матчи (Competitive):** В официальном соревновательном режиме Draftout действует строгий регламент разрешённых модов. Вы используете данный мод исключительно на свой страх и риск. В пользовательских лобби правила устанавливаются владельцем лобби.
 
 ### 📦 Установка
-1. Установите Minecraft **26.1.1** с **Fabric Loader**.
-2. Скачайте файл с [Modrinth](https://modrinth.com/mod/the-draftout-russifier) или поместите файл `ruout-1.0.2.jar` в папку `.minecraft/mods/` (рядом с `draftout-1.15.1.jar`).
+1. Установите Minecraft **26.4.1** с **Fabric Loader**.
+2. Скачайте файл с [Modrinth](https://modrinth.com/mod/the-draftout-russifier) или поместите файл `ruout-1.1.0.jar` в папку `.minecraft/mods/` (рядом с `draftout-1.20.2.jar`).
 3. Запустите игру и выберите русский язык в настройках Minecraft.
 
 ### 🛠️ Сборка из исходников

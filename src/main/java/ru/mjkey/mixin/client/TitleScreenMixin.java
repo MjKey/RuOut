@@ -35,7 +35,7 @@ public abstract class TitleScreenMixin extends Screen {
                 Component.literal("Перевод Draftout"),
                 btn -> {
                     if (this.minecraft != null) {
-                        this.minecraft.setScreen(new RuOutEditorScreen(this));
+                        this.minecraft.gui.setScreen(new RuOutEditorScreen(this));
                     }
                 }
         )

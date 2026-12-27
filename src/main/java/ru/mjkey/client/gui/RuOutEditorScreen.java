@@ -177,14 +177,14 @@ public class RuOutEditorScreen extends Screen {
     @Override
     public void onClose() {
         if (this.minecraft != null) {
-            this.minecraft.setScreen(this.parentScreen);
+            this.minecraft.gui.setScreen(this.parentScreen);
         }
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+    public void extractRenderState(GuiGraphicsExtractor graphics) {
         this.extractMenuBackground(graphics);
-        super.extractRenderState(graphics, mouseX, mouseY, partialTick);
+        super.extractRenderState(graphics);
 
         graphics.centeredText(this.font, Component.literal("Редактор перевода Draftout").withStyle(ChatFormatting.BOLD, ChatFormatting.WHITE), this.width / 2, 6, 0xFFFFFFFF);
 
@@ -244,7 +244,7 @@ public class RuOutEditorScreen extends Screen {
         }
 
         @Override
-        public void extractContent(GuiGraphicsExtractor graphics, int mouseX, int mouseY, boolean isHovered, float partialTick) {
+        public void extractContent(GuiGraphicsExtractor graphics, boolean isHovered) {
             Font font = RuOutEditorScreen.this.font;
             int x = this.getContentX() + 4;
             int y = this.getContentY() + 2;
